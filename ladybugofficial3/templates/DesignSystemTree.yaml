@@ -1,0 +1,449 @@
+page_meta:
+  title: TravelWise - Make Travel Easy for Everyone
+  description: Discover the reality of the world with us. Find your dream destination and explore beautiful places with TravelWise.
+  default_theme: light
+
+layout:
+  - type: Header
+    tag: header
+    className: relative w-full min-h-[760px] flex flex-col bg-blend-color bg-cover bg-center
+    style:
+      backgroundImage: "linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('./images-zip/home.png')"
+    children:
+      - node_type: component
+        component: Navbar
+        className: flex items-center justify-between text-stone-50 px-12 pt-8 animate-in fade-in-0 slide-in-from-top-4 duration-500
+        children:
+          - node_type: element
+            tag: div
+            className: text-xl font-bold uppercase
+            text: TravelWise
+          - node_type: element
+            tag: nav
+            className: flex items-center
+            children:
+              - node_type: element
+                tag: a
+                href: "#"
+                className: px-3 lg:px-10 text-base font-normal capitalize hover:text-primary transition-colors
+                text: Home
+              - node_type: element
+                tag: a
+                href: "#"
+                className: px-3 lg:px-10 text-base font-normal capitalize hover:text-primary transition-colors
+                text: Services
+              - node_type: element
+                tag: a
+                href: "#"
+                className: px-3 lg:px-10 text-base font-normal capitalize hover:text-primary transition-colors
+                text: About
+              - node_type: element
+                tag: a
+                href: "#"
+                className: px-3 lg:px-10 text-base font-normal capitalize hover:text-primary transition-colors
+                text: Contact
+              - node_type: component
+                component: shadcn_dropdown_menu
+                className: ml-4
+                trigger:
+                  component: shadcn_button
+                  props:
+                    variant: ghost
+                    className: rounded-full border border-white text-white hover:bg-white/10 hover:text-white
+                  children:
+                    - node_type: component
+                      component: Icon
+                      props:
+                        name: mdi:web
+                        className: text-lg
+                    - node_type: element
+                      tag: span
+                      className: mx-2 text-base font-semibold
+                      text: English
+                    - node_type: component
+                      component: Icon
+                      props:
+                        name: eva:arrow-down-fill
+                        className: text-xl
+              - node_type: component
+                component: shadcn_dropdown_menu
+                className: ml-2
+                trigger:
+                  component: shadcn_button
+                  props:
+                    variant: ghost
+                    className: rounded-full border border-white text-white hover:bg-white/10 hover:text-white
+                  children:
+                    - node_type: element
+                      tag: span
+                      className: mx-2 text-base font-semibold
+                      text: More Travel
+                    - node_type: component
+                      component: Icon
+                      props:
+                        name: eva:arrow-down-fill
+                        className: text-xl
+      - node_type: element
+        tag: div
+        className: relative z-10 flex-grow flex flex-col justify-center items-center text-center px-6
+        children:
+          - node_type: element
+            tag: h1
+            className: text-white text-4xl md:text-6xl lg:text-7xl font-semibold capitalize leading-tight max-w-4xl mb-6 animate-in fade-in-0 slide-in-from-bottom-8 duration-700
+            text: Make Travel Easy for everyone
+          - node_type: element
+            tag: p
+            className: text-white text-base font-semibold mb-10 animate-in fade-in-0 delay-300 duration-700
+            text: Discover the reality of world with us
+          - node_type: element
+            tag: div
+            className: flex flex-col sm:flex-row items-center gap-6 mb-48 animate-in fade-in-0 delay-500 duration-700
+            children:
+              - node_type: component
+                component: shadcn_button
+                props:
+                  size: lg
+                  className: rounded-full shadow-lg hover:scale-105 transition-transform bg-white text-neutral-800 hover:bg-gray-100
+                text: Lets Explore
+              - node_type: component
+                component: shadcn_button
+                props:
+                  variant: link
+                  className: text-white font-semibold group text-base hover:no-underline
+                children:
+                  - node_type: component
+                    component: Icon
+                    props:
+                      name: ph:play-circle-thin
+                      className: text-4xl mr-2
+                  - node_type: element
+                    tag: span
+                    className: underline group-hover:text-primary transition-colors
+                    text: Watch Video
+          - node_type: element
+            tag: div
+            className: flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 w-full max-w-4xl animate-in fade-in-0 slide-in-from-bottom-8 delay-700 duration-700
+            children:
+              - node_type: element
+                tag: div
+                className: flex items-center gap-3 hover:scale-110 transition-transform
+                children:
+                  - node_type: element
+                    tag: span
+                    className: text-white text-5xl font-semibold
+                    text: "10"
+                  - node_type: element
+                    tag: span
+                    className: text-white/80 text-sm font-semibold w-28 text-start
+                    text: Years of experience
+              - node_type: element
+                tag: div
+                className: hidden md:block w-px h-12 bg-stone-300/50
+              - node_type: element
+                tag: div
+                className: flex items-center gap-3 hover:scale-110 transition-transform
+                children:
+                  - node_type: element
+                    tag: span
+                    className: text-white text-5xl font-semibold
+                    text: 1K+
+                  - node_type: element
+                    tag: span
+                    className: text-white/80 text-sm font-semibold w-28 text-start
+                    text: Beautiful destinations
+              - node_type: element
+                tag: div
+                className: hidden md:block w-px h-12 bg-stone-300/50
+              - node_type: element
+                tag: div
+                className: flex items-center gap-3 hover:scale-110 transition-transform
+                children:
+                  - node_type: element
+                    tag: span
+                    className: text-white text-5xl font-semibold
+                    text: 4K+
+                  - node_type: element
+                    tag: span
+                    className: text-white/80 text-sm font-semibold w-28 text-start
+                    text: Happy customers
+
+  - type: Main
+    tag: main
+    sections:
+      - id: destinations_filter
+        tag: section
+        className: py-16
+        container:
+          className: container mx-auto px-6
+          children:
+            - node_type: element
+              tag: div
+              className: flex flex-col items-center gap-8
+              children:
+                - node_type: element
+                  tag: h2
+                  className: text-foreground text-4xl md:text-6xl font-semibold capitalize leading-tight
+                  text: Find your dream Destination
+                - node_type: element
+                  tag: div
+                  className: flex flex-wrap justify-center gap-4
+                  children:
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: default
+                        className: rounded-full shadow-md hover:scale-110 transition-transform
+                      text: London
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        className: rounded-full hover:scale-110 transition-transform
+                      text: Bangkok
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        className: rounded-full hover:scale-110 transition-transform
+                      text: England
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        className: rounded-full hover:scale-110 transition-transform
+                      text: Singapore
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        className: rounded-full hover:scale-110 transition-transform
+                      text: Italy
+
+      - id: destinations_grid
+        tag: section
+        className: pt-8 pb-16
+        container:
+          className: container mx-auto px-6 lg:px-20
+          children:
+            - node_type: element
+              tag: div
+              className: grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8
+              children:
+                - node_type: component
+                  component: DestinationCard
+                  props:
+                    imageSrc: "./images-zip/sights1.png"
+                    title: "Mountain Hiking Tour"
+                    description: "Mountain Hiking Tour"
+                    price: "$89"
+                    buttonVariant: "default"
+                - node_type: component
+                  component: DestinationCard
+                  props:
+                    imageSrc: "./images-zip/sights2.png"
+                    title: "Machu Picchu, Peru"
+                    description: "Machu Picchu, Peru"
+                    price: "$99"
+                    buttonVariant: "outline"
+                - node_type: component
+                  component: DestinationCard
+                  props:
+                    imageSrc: "./images-zip/sights3.png"
+                    title: "Machu Picchu, Peru"
+                    description: "Machu Picchu, Peru"
+                    price: "$99"
+                    buttonVariant: "outline"
+                - node_type: component
+                  component: DestinationCard
+                  props:
+                    imageSrc: "./images-zip/sights4.png"
+                    title: "Mountain Hiking Tour"
+                    description: "Mountain Hiking Tour"
+                    price: "$89"
+                    buttonVariant: "default"
+                - node_type: component
+                  component: DestinationCard
+                  props:
+                    imageSrc: "./images-zip/sights5.png"
+                    title: "Machu Picchu, Peru"
+                    description: "Machu Picchu, Peru"
+                    price: "$99"
+                    buttonVariant: "outline"
+                - node_type: component
+                  component: DestinationCard
+                  props:
+                    imageSrc: "./images-zip/sights6.png"
+                    title: "Machu Picchu, Peru"
+                    description: "Machu Picchu, Peru"
+                    price: "$99"
+                    buttonVariant: "outline"
+            - node_type: element
+              tag: div
+              className: flex justify-center mt-10
+              children:
+                - node_type: component
+                  component: shadcn_button
+                  props:
+                    variant: outline
+                    size: lg
+                    className: rounded-full hover:scale-105 transition-transform
+                  text: Explore More
+
+      - id: testimonials
+        tag: section
+        className: py-24
+        container:
+          className: container mx-auto px-6 lg:px-20
+          children:
+            - node_type: element
+              tag: h2
+              className: text-center text-foreground text-4xl md:text-6xl font-semibold capitalize mb-16
+              text: Clients Testimonials
+            - node_type: element
+              tag: div
+              className: grid grid-cols-1 md:grid-cols-3 gap-8
+              children:
+                - node_type: component
+                  component: TestimonialCard
+                  props:
+                    text: "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit."
+                    author: "Savannah Nguyen"
+                    avatarColor: "bg-cyan-500"
+                - node_type: component
+                  component: TestimonialCard
+                  props:
+                    text: "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit."
+                    author: "Savannah Nguyen"
+                    avatarColor: "bg-orange-400"
+                - node_type: component
+                  component: TestimonialCard
+                  props:
+                    text: "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit."
+                    author: "Savannah Nguyen"
+                    avatarColor: "bg-lime-700"
+
+      - id: newsletter
+        tag: section
+        className: py-16
+        container:
+          className: container mx-auto px-6 lg:px-20
+          children:
+            - node_type: element
+              tag: div
+              className: relative w-full rounded-2xl overflow-hidden flex items-center justify-center py-24 bg-cover bg-center
+              style:
+                backgroundImage: "linear-gradient(to bottom, oklch(0.53 0.1 195 / 0.38), oklch(0.7 0.1 130 / 0.38)), url('./images-zip/travel.png')"
+              children:
+                - node_type: element
+                  tag: div
+                  className: relative z-10 text-center flex flex-col items-center max-w-lg px-4
+                  children:
+                    - node_type: element
+                      tag: h2
+                      className: text-white text-4xl font-semibold mb-4
+                      text: Sign up to our newsletter
+                    - node_type: element
+                      tag: p
+                      className: text-white text-center text-base mb-8 max-w-sm
+                      text: Recieve latest news, update, and many other things every week.
+                    - node_type: element
+                      tag: div
+                      className: relative w-full max-w-md mx-auto
+                      children:
+                        - node_type: component
+                          component: shadcn_input
+                          props:
+                            type: email
+                            placeholder: Enter Your email address
+                            className: h-14 pl-6 pr-16 rounded-full
+                        - node_type: component
+                          component: shadcn_button
+                          props:
+                            size: icon
+                            className: absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full shadow-lg hover:scale-110 transition-transform
+                          children:
+                            - node_type: component
+                              component: Icon
+                              props:
+                                name: fa:send
+                                className: text-white text-base
+
+  - type: Footer
+    tag: footer
+    className: px-6 lg:px-20 py-16
+    container:
+      className: container mx-auto
+      children:
+        - node_type: element
+          tag: div
+          className: grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8
+          children:
+            - node_type: element
+              tag: div
+              className: col-span-2 lg:col-span-1
+              children:
+                - node_type: element
+                  tag: h3
+                  className: text-foreground text-xl font-bold mb-4
+                  text: Travelwise
+                - node_type: element
+                  tag: p
+                  className: text-muted-foreground text-base mb-6
+                  text: Enjoy the touring with Salty
+                - node_type: element
+                  tag: div
+                  className: flex gap-4
+                  children:
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        size: icon
+                        className: rounded-full hover:scale-110 transition-transform
+                      children:
+                        - node_type: component
+                          component: Icon
+                          props:
+                            name: mdi:facebook
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        size: icon
+                        className: rounded-full hover:scale-110 transition-transform
+                      children:
+                        - node_type: component
+                          component: Icon
+                          props:
+                            name: mdi:instagram
+                    - node_type: component
+                      component: shadcn_button
+                      props:
+                        variant: outline
+                        size: icon
+                        className: rounded-full hover:scale-110 transition-transform
+                      children:
+                        - node_type: component
+                          component: Icon
+                          props:
+                            name: mdi:twitter
+            - node_type: component
+              component: FooterLinkGroup
+              props:
+                title: Resources
+                links: ["Download", "Help Center", "Guide Book", "App Directory"]
+            - node_type: component
+              component: FooterLinkGroup
+              props:
+                title: Travellers
+                links: ["Why Travellers", "Enterprice", "Customer Stories", "Instagram post"]
+            - node_type: component
+              component: FooterLinkGroup
+              props:
+                title: Company
+                links: ["Travelling", "About Locato", "Success", "Information"]
+            - node_type: component
+              component: FooterLinkGroup
+              props:
+                title: Get App
+                links: ["App Store", "Google Play Store"]

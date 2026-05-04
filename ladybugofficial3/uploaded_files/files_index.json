@@ -1,0 +1,85 @@
+{
+  "documents": [],
+  "tables_parsed": [],
+  "tables_source_info": [],
+  "images": [
+    {
+      "original_name": "LB_BRAND_v3a",
+      "file_name": "LB_BRAND_v3a.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/LB_BRAND_v3a.png",
+      "rel_path": "images/LB_BRAND_v3a.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "LB_BRAND_v3e",
+      "file_name": "LB_BRAND_v3e.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/LB_BRAND_v3e.png",
+      "rel_path": "images/LB_BRAND_v3e.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "LB_BRAND_v3b",
+      "file_name": "LB_BRAND_v3b.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/LB_BRAND_v3b.png",
+      "rel_path": "images/LB_BRAND_v3b.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "LB_BRAND_v3f",
+      "file_name": "LB_BRAND_v3f.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/LB_BRAND_v3f.png",
+      "rel_path": "images/LB_BRAND_v3f.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "img_mainVisual03",
+      "file_name": "img_mainVisual03.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/img_mainVisual03.png",
+      "rel_path": "images/img_mainVisual03.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "img_mainVisual02",
+      "file_name": "img_mainVisual02.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/img_mainVisual02.png",
+      "rel_path": "images/img_mainVisual02.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "img_mainVisual01",
+      "file_name": "img_mainVisual01.png",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/public/images/img_mainVisual01.png",
+      "rel_path": "images/img_mainVisual01.png",
+      "file_type": "png",
+      "category": "images"
+    }
+  ],
+  "summary": {
+    "total_files": 8,
+    "by_category": {
+      "documents": 0,
+      "tables_parsed": 0,
+      "tables_source_info": 0,
+      "images": 7,
+      "document": 1
+    },
+    "processing_time": null
+  },
+  "document": [
+    {
+      "original_name": "새 노트",
+      "file_name": "새 노트.md",
+      "file_path": "/data/workspace/3c90c50d-1cf0-4622-8fa8-c4e84fc805a4/ladybug_trust_final/uploaded_files/documents/새 노트.md",
+      "file_type": "md",
+      "category": "document",
+      "summary": "Processed 새 노트 for coding",
+      "source_id": "2049868841820803072"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+====================================================================================================
+AI HANDOVER NOTE
+====================================================================================================
+
+DESIGN PHILOSOPHY:
+The design system is engineered for a modern, vibrant, and trustworthy travel agency brand. The aesthetic is clean and energetic, leveraging a prominent orange brand color to evoke excitement and adventure. The layout is based on a modular grid, using cards and clear sections to present information logically. The overall feel is professional yet approachable, aiming to build user confidence through a polished interface and clear calls-to-action.
+
+TYPOGRAPHY:
+- Sans-serif (--font-sans): 'Poppins' is chosen for its clean, geometric, and friendly appearance, which aligns perfectly with the modern and approachable tone of a travel brand. It offers excellent readability for UI elements, headings, and body text.
+- Monospace (--font-mono): 'JetBrains Mono' is included for any potential need to display structured data, code snippets, or technical details, providing clarity and a professional feel.
+
+COLOR SYSTEM:
+- Brand Color: The core brand color is a vibrant orange (oklch(0.7 0.18 45)), symbolizing energy, enthusiasm, and warmth. This color is mapped to `--brand` and is used for primary actions, highlights, and accents to guide the user's attention.
+- Semantic Mapping:
+  - `--primary` and `--brand` are aliased to the brand's orange, ensuring that default Shadcn components like buttons adopt the brand's identity.
+  - `--ring` also uses the brand orange for focus states, creating a cohesive interactive experience.
+  - `--secondary` is a neutral gray, used for less important actions or alternative styles.
+  - The color system is defined in OKLCH for future-proof, perceptually uniform color management.
+  - Both light and dark modes are fully supported with high-contrast pairings for accessibility.
+
+USAGE GUIDE:
+- Layout: The page structure is built on full-width sections with centered containers. Use `py-16` or `py-24` for vertical rhythm between sections.
+- Components: Prioritize semantic Shadcn components (`Button`, `Card`, `Input`). Use `variant="default"` for primary orange buttons and `variant="outline"` or `variant="secondary"` for others.
+- Effects: Subtle transitions (`transition-all duration-300`) and hover effects (`hover:scale-105`) are encouraged to add dynamism. Use the provided animation classes from `tw-animate-css` for entrance animations.
+- Spacing: Follow a 4px grid (Tailwind's default). Use `gap-8` for grids and `space-y-*` for vertical stacks.
+- Radii: A consistent radius of `1rem` (`rounded-2xl`) is used for cards and containers, while `9999px` (`rounded-full`) is used for pill-shaped buttons and tags, creating a soft and modern look.
+
+====================================================================================================
+*/
+
+:root {
+  --background: oklch(0.99 0.01 240);
+  --foreground: oklch(0.21 0.03 240);
+  --card: oklch(0.96 0.02 240);
+  --card-foreground: oklch(0.21 0.03 240);
+  --popover: oklch(0.99 0.01 240);
+  --popover-foreground: oklch(0.21 0.03 240);
+  --primary: oklch(0.7 0.18 45);
+  --primary-foreground: oklch(0.98 0.02 45);
+  --secondary: oklch(0.94 0.02 240);
+  --secondary-foreground: oklch(0.21 0.03 240);
+  --muted: oklch(0.94 0.02 240);
+  --muted-foreground: oklch(0.45 0.03 240);
+  --accent: oklch(0.94 0.02 240);
+  --accent-foreground: oklch(0.21 0.03 240);
+  --destructive: oklch(0.65 0.22 25);
+  --destructive-foreground: oklch(0.98 0.02 25);
+  --border: oklch(0.91 0.02 240);
+  --input: oklch(0.91 0.02 240);
+  --ring: oklch(0.7 0.18 45);
+  --radius: 1rem;
+
+  /* Extended Tokens */
+  --brand: oklch(0.7 0.18 45);
+  --brand-foreground: oklch(0.98 0.02 45);
+  --brand-muted: oklch(0.98 0.05 45);
+  --link: oklch(0.7 0.18 45);
+  --link-foreground: oklch(0.7 0.18 45);
+  --success: oklch(0.7 0.15 150);
+  --success-foreground: oklch(0.1 0.05 150);
+  --warning: oklch(0.8 0.2 85);
+  --warning-foreground: oklch(0.2 0.05 85);
+  --info: oklch(0.7 0.15 240);
+  --info-foreground: oklch(0.98 0.02 240);
+
+  /* Chart Tokens */
+  --chart-1: oklch(0.7 0.15 260);
+  --chart-2: oklch(0.7 0.18 45);
+  --chart-3: oklch(0.75 0.18 150);
+  --chart-4: oklch(0.7 0.15 210);
+  --chart-5: oklch(0.8 0.2 85);
+
+  /* Sidebar Tokens */
+  --sidebar: oklch(0.98 0.01 240);
+  --sidebar-foreground: oklch(0.45 0.03 240);
+  --sidebar-primary: oklch(0.7 0.18 45);
+  --sidebar-primary-foreground: oklch(0.98 0.02 45);
+  --sidebar-accent: oklch(0.94 0.02 240);
+  --sidebar-accent-foreground: oklch(0.21 0.03 240);
+  --sidebar-border: oklch(0.91 0.02 240);
+  --sidebar-ring: oklch(0.7 0.18 45);
+}
+
+.dark {
+  --background: oklch(0.11 0.03 240);
+  --foreground: oklch(0.95 0.02 240);
+  --card: oklch(0.15 0.03 240);
+  --card-foreground: oklch(0.95 0.02 240);
+  --popover: oklch(0.11 0.03 240);
+  --popover-foreground: oklch(0.95 0.02 240);
+  --primary: oklch(0.7 0.18 45);
+  --primary-foreground: oklch(0.98 0.02 45);
+  --secondary: oklch(0.22 0.03 240);
+  --secondary-foreground: oklch(0.95 0.02 240);
+  --muted: oklch(0.22 0.03 240);
+  --muted-foreground: oklch(0.65 0.03 240);
+  --accent: oklch(0.22 0.03 240);
+  --accent-foreground: oklch(0.95 0.02 240);
+  --destructive: oklch(0.65 0.22 25);
+  --destructive-foreground: oklch(0.98 0.02 25);
+  --border: oklch(0.22 0.03 240);
+  --input: oklch(0.22 0.03 240);
+  --ring: oklch(0.7 0.18 45);
+
+  /* Extended Tokens */
+  --brand: oklch(0.7 0.18 45);
+  --brand-foreground: oklch(0.98 0.02 45);
+  --brand-muted: oklch(0.25 0.06 45);
+  --link: oklch(0.75 0.2 45);
+  --link-foreground: oklch(0.75 0.2 45);
+  --success: oklch(0.6 0.18 150);
+  --success-foreground: oklch(0.98 0.02 150);
+  --warning: oklch(0.75 0.22 85);
+  --warning-foreground: oklch(0.15 0.05 85);
+  --info: oklch(0.65 0.18 240);
+  --info-foreground: oklch(0.1 0.02 240);
+
+  /* Chart Tokens */
+  --chart-1: oklch(0.7 0.15 260);
+  --chart-2: oklch(0.7 0.18 45);
+  --chart-3: oklch(0.75 0.18 150);
+  --chart-4: oklch(0.7 0.15 210);
+  --chart-5: oklch(0.8 0.2 85);
+
+  /* Sidebar Tokens */
+  --sidebar: oklch(0.11 0.03 240);
+  --sidebar-foreground: oklch(0.65 0.03 240);
+  --sidebar-primary: oklch(0.7 0.18 45);
+  --sidebar-primary-foreground: oklch(0.98 0.02 45);
+  --sidebar-accent: oklch(0.22 0.03 240);
+  --sidebar-accent-foreground: oklch(0.95 0.02 240);
+  --sidebar-border: oklch(0.22 0.03 240);
+  --sidebar-ring: oklch(0.7 0.18 45);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius: var(--radius);
+
+  /* Extended Tokens */
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-muted: var(--brand-muted);
+  --color-link: var(--link);
+  --color-link-foreground: var(--link-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+
+  /* Chart Tokens */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Sidebar Tokens */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  :root {
+    --font-sans: 'Poppins', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    @apply bg-primary/40;
+  }
+
+  code, kbd, samp, pre {
+    font-family: var(--font-mono);
+  }
+}
